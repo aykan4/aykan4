@@ -30,7 +30,7 @@ If you want to talk about a project, or just see what I have built, the links be
 ## Socials
 
 Portfolio: https://kodmimar.com.tr
-LinkedIn: https://www.linkedin.com/in/aykan-g%C3%BClery%C3%BCz-19251a44
+LinkedIn: https://www.linkedin.com/in/aykanguleryuz
 
 ## Tech Stack
 
